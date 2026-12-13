@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pg-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#050816" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#pg-grad)" stroke-width="2.5" />
+  <text
+    x="50%"
+    y="53%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="url(#pg-grad)"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-weight="800"
+    font-size="26"
+    letter-spacing="-1"
+  >
+    PG
+  </text>
+</svg>

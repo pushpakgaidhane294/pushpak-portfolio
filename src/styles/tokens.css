@@ -1,0 +1,56 @@
+:root {
+  /* Core Surfaces — Deep Dark Navy & Obsidian */
+  --bg-primary: #050816;
+  --bg-secondary: #0a1026;
+  --bg-tertiary: #0f1733;
+  --surface-glass: rgba(13, 20, 44, 0.68);
+  --surface-glass-hover: rgba(18, 28, 60, 0.84);
+  --surface-elevated: rgba(16, 24, 52, 0.9);
+
+  /* Brand Accents — Electric Blue & Purple */
+  --accent-blue: #38bdf8;
+  --accent-blue-strong: #2563eb;
+  --accent-purple: #8b5cf6;
+  --accent-violet: #a855f7;
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #6366f1 50%, #a855f7 100%);
+  --accent-gradient-subtle: linear-gradient(
+    135deg,
+    rgba(56, 189, 248, 0.14) 0%,
+    rgba(139, 92, 246, 0.14) 100%
+  );
+
+  /* Borders & Glows */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(56, 189, 248, 0.35);
+  --border-purple: rgba(139, 92, 246, 0.38);
+  --glow-blue: 0 0 40px rgba(56, 189, 248, 0.18);
+  --glow-purple: 0 0 48px rgba(139, 92, 246, 0.18);
+  --shadow-card: 0 18px 40px -18px rgba(2, 6, 23, 0.85);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Text Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --status-success: #34d399;
+  --status-error: #fb7185;
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --nav-height: 74px;
+  --section-py: clamp(4.5rem, 8vw, 6.5rem);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-med: 280ms var(--ease-out);
+}
